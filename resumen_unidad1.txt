@@ -24,3 +24,34 @@ Requiere grandes cantidades de datos que los sistemas procesan para identificar 
 Los algoritmos ajustan sus modelos para mejorar sus respuestas o decisiones basándose en esos datos.
 
 Un ejemplo es el procesamiento del lenguaje natural, que no solo entiende el lenguaje humano, sino que puede generarlo.
+
+Aprendizaje Automático (Machine Learning)
+El aprendizaje automático (AA) es un subcampo de la inteligencia artificial que se enfoca en desarrollar algoritmos y modelos matemáticos que permiten a las computadoras aprender automáticamente a través de los datos, sin necesidad de programación explícita para cada tarea.
+
+¿Cómo funciona?
+El sistema utiliza datos de entrenamiento para ajustar un modelo mediante un proceso llamado "ajuste" o "entrenamiento".
+
+Usando funciones de pérdida para medir errores y técnicas de optimización (como descenso de gradiente), el algoritmo mejora sus predicciones continuamente.
+
+Cuantos más datos de calidad reciba, más preciso será el modelo.
+
+Procesos clave:
+Recopilación de datos: La IA junta gran cantidad de datos para analizar patrones.
+
+Diseño de pautas: Identifica datos relevantes que permitan aprender reglas o patrones.
+
+Entrenamiento: Ajusta modelos para coincidir con respuestas conocidas.
+
+Predicción y mejora: Utiliza el modelo para tomar decisiones y mejora con más datos.
+
+Tipos principales
+Existen varios tipos generales de aprendizaje automático según cómo el modelo aprende, pero a grandes rasgos se pueden clasificar en:
+
+Aprendizaje supervisado (con datos etiquetados)
+
+Aprendizaje no supervisado (descubrimiento de patrones sin etiquetas)
+
+Aprendizaje por refuerzo (aprende con recompensas)
+
+Aplicaciones
+Se aplica en muchas áreas como reconocimiento de voz, diagnóstico médico, detección de fraudes, análisis de mercados, robótica, entre otras.
