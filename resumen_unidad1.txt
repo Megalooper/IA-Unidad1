@@ -1,0 +1,26 @@
+Unidad I: Inteligencia Artificial (IA)
+Definición
+La inteligencia artificial es un campo de la informática dedicado a crear sistemas y algoritmos que imiten capacidades cognitivas humanas como aprender, razonar, adaptar y tomar decisiones para resolver problemas complejos. Incluye el reconocimiento de voz, comprensión del lenguaje, diagnóstico médico, y más. La IA busca facilitar y mejorar las capacidades humanas, no reemplazarlas.
+
+Historia y evolución
+Décadas de 1950 a 1970: Concepto formalizado en 1956; investigaciones iniciales centradas en razonamiento simbólico y resolución de problemas. Estados Unidos (ej. DARPA) exploró máquinas que emulasen razonamiento humano básico y planificación.
+
+Avances posteriores: Desarrollo de sistemas expertos, automatización del razonamiento, y asistentes inteligentes precursores de tecnologías actuales (antes de Siri o Alexa).
+
+Presente: Crecimiento impulsado por aprendizaje profundo, redes neuronales y procesamiento de lenguaje natural, con amplia aplicación en áreas industriales como salud y comercio.
+
+Diferencias entre IA y Aprendizaje Automático (AA)
+La IA es un concepto amplio que engloba muchas técnicas y subcampos cuyo objetivo es crear sistemas inteligentes.
+
+El AA es un subconjunto de IA que permite a las máquinas aprender automáticamente de grandes cantidades de datos y mejorar con la experiencia sin programación explícita.
+
+AA usa algoritmos y modelos que se entrenan con datos para tomar decisiones o hacer predicciones; a mayor cantidad de datos, mejor es el aprendizaje.
+
+Otros subcampos dentro de IA incluyen aprendizaje profundo, robótica, procesamiento de lenguaje natural y sistemas expertos.
+
+Funcionamiento básico de la IA
+Requiere grandes cantidades de datos que los sistemas procesan para identificar patrones.
+
+Los algoritmos ajustan sus modelos para mejorar sus respuestas o decisiones basándose en esos datos.
+
+Un ejemplo es el procesamiento del lenguaje natural, que no solo entiende el lenguaje humano, sino que puede generarlo.
